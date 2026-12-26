@@ -9,7 +9,6 @@ namespace BreakableTurrets.Components
         private void Awake()
         {
             CurrentHealth = Plugin.ConfigMaxHealth.Value;
-            Plugin.Logger.LogInfo($"Turret initialized with {CurrentHealth} health.");
         }
 
         public void Damage(int damage)

@@ -1,6 +1,6 @@
 {
   "name": "BreakableTurrets",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "https://github.com/Dustin21335/BreakableTurrets",
   "description": "A Lethal Company mod that gives turrets health and allows them to be destroyed!",
   "dependencies": [
